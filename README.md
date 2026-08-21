@@ -1,0 +1,2 @@
+# ODOO-HACKATHON-
+Odoo hackathon for KALASH, NANDANI, NAMAN, TIYA
